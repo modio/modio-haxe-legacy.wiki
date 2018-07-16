@@ -49,18 +49,24 @@ isLoggedIn():Bool
 ## logout
 
 ```
-logout(https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modiologout):Bool
+logout():Bool
 ```
 
-[See SDK documentation]()
+[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modiologout)
 
 # Mods
 
 ## getMods
 
 ```
-getMods(Int, Int, Int, (Array<Dynamic>, response_code:Int)):Int
+getMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response_code:Int)):Int
 ```
+
+This filter types are available:
+* MODIO_SORT_BY_ID
+* MODIO_SORT_BY_RATING
+* MODIO_SORT_BY_DATE_LIVE
+* MODIO_SORT_BY_DATE_UPDATED
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modiogetmods)
 
@@ -143,7 +149,7 @@ prioritizeDownload(mod_id:Int):Void
 ## setDownloadListener
 
 ```
-setDownloadListener(callback:(Int, Int)):Void
+setDownloadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiosetdownloadlistener)
@@ -177,7 +183,7 @@ getModState(mod_id:Int):Int
 ## setUploadListener
 
 ```
-setUploadListener(callback:(Int, Int)):Void
+setUploadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiosetuploadlistener)
@@ -195,7 +201,7 @@ getModfileUploadQueue():Array<Dynamic>
 ## addModfile
 
 ```
-addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response_code:Int, Void)):Int
+addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response_code:Int)):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Modfiles-%28C-compatible%29#modioaddmodfile)
@@ -205,7 +211,7 @@ addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response_code:I
 ## getAuthenticatedUser
 
 ```
-getAuthenticatedUser(Int, Dynamic):Int
+getAuthenticatedUser(callback:(response_code:Int, user:Dynamic)):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Me-%28C-compatible%29#modiogetauthenticateduser)
