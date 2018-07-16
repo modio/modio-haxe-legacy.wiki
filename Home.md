@@ -62,7 +62,7 @@ logout():Bool
 getMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response_code:Int)):Int
 ```
 
-This filter types are available:
+The following filters types are available so far:
 * MODIO_SORT_BY_ID
 * MODIO_SORT_BY_RATING
 * MODIO_SORT_BY_DATE_LIVE
