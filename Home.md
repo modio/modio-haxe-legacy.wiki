@@ -25,7 +25,7 @@ process():Void
 ## emailRequest
 
 ```
-emailRequest(String, (Int, Void)):Void
+emailRequest(email:String, callback:(response_code:Int, Void)):Void
 ```
 
 [see SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailrequest)
@@ -33,7 +33,7 @@ emailRequest(String, (Int, Void)):Void
 ## emailExchange
 
 ```
-emailExchange(String, (Int, Void)):Void
+emailExchange(security_code:String, callback:(response_code:Int, Void)):Void
 ```
 
 [see SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailexchange)
@@ -59,7 +59,7 @@ logout(https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compat
 ## getMods
 
 ```
-getMods(Int, Int, Int, (Array<Dynamic>, Int, Void)):Int
+getMods(Int, Int, Int, (Array<Dynamic>, response_code:Int, Void)):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modiogetmods)
@@ -67,7 +67,7 @@ getMods(Int, Int, Int, (Array<Dynamic>, Int, Void)):Int
 ## addMod
 
 ```
-addMod(ModCreator, (Int, Void)):Int
+addMod(mod_creator:ModCreator, callback:(response_code:Int, Void)):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modioaddmod)
@@ -75,7 +75,7 @@ addMod(ModCreator, (Int, Void)):Int
 ## editMod
 
 ```
-editMod(Int, ModEditor, (Int, Void)):Int
+editMod(mod_id:Int, mod_editor:ModEditor, callback:(response_code:Int, Void)):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modioeditmod)
@@ -85,7 +85,7 @@ editMod(Int, ModEditor, (Int, Void)):Int
 ## subscribeToMod
 
 ```
-subscribeToMod(Int, (Int, Void)):Void
+subscribeToMod(mod_id:Int, callback:(response_code:Int, Void)):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Subscriptions#subscribemod)
@@ -93,7 +93,7 @@ subscribeToMod(Int, (Int, Void)):Void
 ## unsubscribeFromMod
 
 ```
-unsubscribeFromMod(Int, (Int, Void)):Void
+unsubscribeFromMod(mod_id:Int, callback:(response_code:Int, Void)):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Subscriptions#unsubscribemod)
@@ -103,7 +103,7 @@ unsubscribeFromMod(Int, (Int, Void)):Void
 ## installMod
 
 ```
-installMod(Int):Void
+installMod(mod_id:Int):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioinstallmod)
@@ -111,7 +111,7 @@ installMod(Int):Void
 ## uninstallMod
 
 ```
-uninstallMod(Int):Void
+uninstallMod(mod_id:Int):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiouninstallmod)
@@ -127,7 +127,7 @@ pauseDownloads():Void
 ## resumeDownloads
 
 ```
-resumeDownloads(Void):Void
+resumeDownloads():Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioresumedownloads)
@@ -135,7 +135,7 @@ resumeDownloads(Void):Void
 ## prioritizeDownload
 
 ```
-prioritizeDownload(Int):Void
+prioritizeDownload(mod_id:Int):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioprioritizemoddownload)
@@ -143,7 +143,7 @@ prioritizeDownload(Int):Void
 ## setDownloadListener
 
 ```
-setDownloadListener((Int, Int, Void)):Void
+setDownloadListener(callback:(Int, Int, Void)):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiosetdownloadlistener)
@@ -167,7 +167,7 @@ getInstalledMods():Array<Dynamic>
 ## getModState
 
 ```
-getModState(Int):Int
+getModState(mod_id:Int):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmodstate)
@@ -177,7 +177,7 @@ getModState(Int):Int
 ## setUploadListener
 
 ```
-setUploadListener((Int, Int, Void)):Void
+setUploadListener(callback:(Int, Int, Void)):Void
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiosetuploadlistener)
@@ -195,7 +195,7 @@ getModfileUploadQueue():Array<Dynamic>
 ## addModfile
 
 ```
-addModfile(Int, ModfileCreator, (Int, Void)):Int
+addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response_code:Int, Void)):Int
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Modfiles-%28C-compatible%29#modioaddmodfile)
