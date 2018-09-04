@@ -2,24 +2,6 @@ Welcome to the modioHaxe wiki!
 
 These are the functions and classes wrapped so far:
 
-# Subscriptions
-
-## subscribeToMod
-
-```
-subscribeToMod(mod_id:Int, callback:(response_code:Int)):Void
-```
-
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Subscriptions#subscribemod)
-
-## unsubscribeFromMod
-
-```
-unsubscribeFromMod(mod_id:Int, callback:(response_code:Int)):Void
-```
-
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Subscriptions#unsubscribemod)
-
 # Downloads
 
 ## installMod
