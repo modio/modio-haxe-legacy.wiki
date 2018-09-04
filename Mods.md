@@ -1,7 +1,7 @@
-# getMods
+# getAllMods
 
 ```
-getMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response_code:Int)):Int
+getAllMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response_code:Int)):Int
 ```
 
 The following filters types are available so far:
@@ -10,7 +10,7 @@ The following filters types are available so far:
 * MODIO_SORT_BY_DATE_LIVE
 * MODIO_SORT_BY_DATE_UPDATED
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modiogetmods)
+[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modiogetallmods)
 
 # addMod
 
