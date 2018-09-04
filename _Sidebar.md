@@ -2,7 +2,6 @@
 
 * [[Home]]
 * [[Getting Started]]
-
 * Methods
   * [[Initialization and process]]
   * [[User Authentication]]
@@ -12,5 +11,4 @@
   * [[Me]]
   * [[Downloads]]
   * [[Uploads]]
-
 * [[Building]]
