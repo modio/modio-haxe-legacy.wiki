@@ -103,13 +103,3 @@ addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response_code:I
 ```
 
 [See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Modfiles-%28C-compatible%29#modioaddmodfile)
-
-# Me (current user methods)
-
-## getAuthenticatedUser
-
-```
-getAuthenticatedUser(callback:(response_code:Int, user:Dynamic)):Int
-```
-
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Me-%28C-compatible%29#modiogetauthenticateduser)
