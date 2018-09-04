@@ -1,14 +1,16 @@
-[[Home]]
-Methods
-[[Getting Started]]
-[[Initialization and process]]
-[[Mods]]
-[[Downloads]]
+# Contents
 
-[[Me]]
+* [[Home]]
+* [[Getting Started]]
 
+* Methods
+  * [[Initialization and process]]
+  * [[User Authentication]]
+  * [[Mods]]
+  * [[Modfiles]]
+  * [[Subscriptions]]
+  * [[Me]]
+  * [[Downloads]]
+  * [[Uploads]]
 
-[[Subscriptions]]
-[[Uploads]]
-[[User Authentication]]
-[[Building]]
+* [[Building]]
