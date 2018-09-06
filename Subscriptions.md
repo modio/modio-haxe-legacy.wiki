@@ -1,6 +1,6 @@
 # subscribeToMod
 
-```
+```haxe
 subscribeToMod(mod_id:Int, callback:(response_code:Int)):Void
 ```
 
@@ -21,7 +21,7 @@ Subscribe the authenticated user to a corresponding mod.
 
 # unsubscribeFromMod
 
-```
+```haxe
 unsubscribeFromMod(mod_id:Int, callback:(response_code:Int)):Void
 ```
 
