@@ -4,7 +4,13 @@
 installMod(mod_id:Int):Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioinstallmod)
+Adds the corresponding mod to download queue to be installed locally.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `Int` | Mod's unique identifier. |
 
 # uninstallMod
 
@@ -12,7 +18,13 @@ installMod(mod_id:Int):Void
 uninstallMod(mod_id:Int):Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiouninstallmod)
+Removes the corresponding mod from the local storage.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `Int` | Mod's unique identifier. |
 
 # pauseDownloads
 
@@ -20,7 +32,7 @@ uninstallMod(mod_id:Int):Void
 pauseDownloads():Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiopausedownloads)
+Pauses the current downloads. The state of the download queue is stored to it can be continued even after the mod.io SDK is shutdown.
 
 # resumeDownloads
 
@@ -28,7 +40,7 @@ pauseDownloads():Void
 resumeDownloads():Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioresumedownloads)
+Resumes the downloads after a pause.
 
 # prioritizeDownload
 
@@ -36,7 +48,13 @@ resumeDownloads():Void
 prioritizeDownload(mod_id:Int):Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioprioritizemoddownload)
+Puts the corresponding mod download to the front of the download queue.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id | `Int` | Mod's unique identifier. |
 
 # setDownloadListener
 
@@ -44,7 +62,11 @@ prioritizeDownload(mod_id:Int):Void
 setDownloadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiosetdownloadlistener)
+Registers a function to be called every time a mod is installed.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| callback    | `(response_code:Int, mod_id:Int)` | Function called once the process finished. |
 
 # getModDownloadQueue
 
@@ -52,7 +74,7 @@ setDownloadListener(callback:(response_code:Int, mod_id:Int)):Void
 getModDownloadQueue():Array<Dynamic>
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmoddownloadqueue)
+Returns an array of [[QueuedModDownload]] objects which represents the mods that are currently queued to be installed.
 
 # getInstalledMods
 
@@ -60,7 +82,7 @@ getModDownloadQueue():Array<Dynamic>
 getInstalledMods():Array<Dynamic>
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetinstalledmods)
+Returns an array of [[InstalledMod]] objects which represents the mods that are locally installed.
 
 # getModState
 
@@ -68,4 +90,4 @@ getInstalledMods():Array<Dynamic>
 getModState(mod_id:Int):Int
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmodstate)
+Returns the state of the corresponding mod, see [[Mod states]].
