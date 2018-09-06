@@ -1,6 +1,6 @@
 # getAuthenticatedUser
 
-```
+```haxe
 getAuthenticatedUser(callback:(response_code:Int, user:Dynamic)):Int
 ```
 
