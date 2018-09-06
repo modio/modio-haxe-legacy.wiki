@@ -1,6 +1,6 @@
 # addModfile
 
-```
+```haxe
 addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response_code:Int)):Int
 ```
 
