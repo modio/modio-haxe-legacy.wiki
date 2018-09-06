@@ -44,7 +44,7 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 # isLoggedIn
 
-```
+```haxe
 isLoggedIn():Bool
 ```
 
@@ -52,7 +52,7 @@ Returns true if the user is logged in, otherwise returns false.
 
 # logout
 
-```
+```haxe
 logout():Bool
 ```
 
