@@ -4,4 +4,17 @@
 getAuthenticatedUser(callback:(response_code:Int, user:Dynamic)):Int
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Me-%28C-compatible%29#modiogetauthenticateduser)
+Get the authenticated user details.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| callback    | `(response_code:Int, user:Dynamic)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mods          | `Dynamic` | [[User]] object returned. |
+| response_code | `Int` | Response status http code. |
