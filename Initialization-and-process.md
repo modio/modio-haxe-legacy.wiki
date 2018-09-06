@@ -15,7 +15,7 @@ Initializes mod.io SDK on your project to access API functionality. This will se
 
 # process
 
-```
+```haxe
 process():Void
 ```
 
