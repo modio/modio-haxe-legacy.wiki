@@ -1,6 +1,6 @@
 # installMod
 
-```
+```haxe
 installMod(mod_id:Int):Void
 ```
 
@@ -14,7 +14,7 @@ Adds the corresponding mod to download queue to be installed locally.
 
 # uninstallMod
 
-```
+```haxe
 uninstallMod(mod_id:Int):Void
 ```
 
@@ -28,7 +28,7 @@ Removes the corresponding mod from the local storage.
 
 # pauseDownloads
 
-```
+```haxe
 pauseDownloads():Void
 ```
 
@@ -36,7 +36,7 @@ Pauses the current downloads. The state of the download queue is stored to it ca
 
 # resumeDownloads
 
-```
+```haxe
 resumeDownloads():Void
 ```
 
@@ -44,7 +44,7 @@ Resumes the downloads after a pause.
 
 # prioritizeDownload
 
-```
+```haxe
 prioritizeDownload(mod_id:Int):Void
 ```
 
@@ -58,7 +58,7 @@ Puts the corresponding mod download to the front of the download queue.
 
 # setDownloadListener
 
-```
+```haxe
 setDownloadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
@@ -70,7 +70,7 @@ Registers a function to be called every time a mod is installed.
 
 # getModDownloadQueue
 
-```
+```haxe
 getModDownloadQueue():Array<Dynamic>
 ```
 
@@ -78,7 +78,7 @@ Returns an array of [[QueuedModDownload]] objects which represents the mods that
 
 # getInstalledMods
 
-```
+```haxe
 getInstalledMods():Array<Dynamic>
 ```
 
@@ -86,7 +86,7 @@ Returns an array of [[InstalledMod]] objects which represents the mods that are 
 
 # getModState
 
-```
+```haxe
 getModState(mod_id:Int):Int
 ```
 
