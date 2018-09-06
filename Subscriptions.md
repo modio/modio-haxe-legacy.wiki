@@ -4,7 +4,20 @@
 subscribeToMod(mod_id:Int, callback:(response_code:Int)):Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Subscriptions#subscribemod)
+Subscribe the authenticated user to a corresponding mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id          | `Int` | Mod's unique identifier. |
+| callback    | `(response_code:Int)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `Int` | Response status http code. |
 
 # unsubscribeFromMod
 
@@ -12,4 +25,17 @@ subscribeToMod(mod_id:Int, callback:(response_code:Int)):Void
 unsubscribeFromMod(mod_id:Int, callback:(response_code:Int)):Void
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/Subscriptions#unsubscribemod)
+Unsubscribe the authenticated user from the corresponding mod.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| mod_id          | `Int` | Mod's unique identifier. |
+| callback    | `(response_code:Int)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `Int` | Response status http code. |
