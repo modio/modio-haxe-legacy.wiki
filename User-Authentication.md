@@ -1,18 +1,46 @@
+User Authentication methods make possible handling user sessions. For more information about the methods wrapped please visit [User Authentication (C compatible)](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29) documentation on the SDK wiki.
+
 # emailRequest
 
-```
+```haxe
 emailRequest(email:String, callback:(response_code:Int)):Void
 ```
 
-[see SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailrequest)
+Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| email    | `String` | User's email. |
+| callback | `(response_code:Int)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `Int` | Response status http code. |
 
 # emailExchange
 
-```
+```haxe
 emailExchange(security_code:String, callback:(response_code:Int)):Void
 ```
 
-[see SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailexchange)
+Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
+
+## Function parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| security_code | `String` | 5-digit code sent to users via email when `emailRequest` was called. |
+| callback | `(response_code:Int)` | Function called once the process finished. |
+
+## Callback parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| response_code | `Int` | Response status http code. |
 
 # isLoggedIn
 
@@ -20,7 +48,7 @@ emailExchange(security_code:String, callback:(response_code:Int)):Void
 isLoggedIn():Bool
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioisloggedin)
+Returns true if the user is logged in, otherwise returns false.
 
 # logout
 
@@ -28,4 +56,4 @@ isLoggedIn():Bool
 logout():Bool
 ```
 
-[See SDK documentation](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modiologout)
+Logs out the user from mod.io.
