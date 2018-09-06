@@ -1,6 +1,6 @@
 # setUploadListener
 
-```
+```haxe
 setUploadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
@@ -21,7 +21,7 @@ Registers a function to be called every time a modfile upload finishes.
 
 # getModfileUploadQueue
 
-```
+```haxe
 getModfileUploadQueue():Array<Dynamic>
 ```
 
