@@ -11,4 +11,22 @@
   * [[Me]]
   * [[Downloads]]
   * [[Uploads]]
+* Constants
+  * [[Environment]]
+  * [[Filter type]]
+  * [[Mod states]]
+  * [[Response codes]]
+* Schemas
+  * [[Mod]]
+  * [[User]]
+  * [[Modfile]]
+  * [[QueuedModDownload]]
+  * [[InstalledMod]]
+  * [[QueuedModfileUpload]]
+* Creators
+  * [[ModCreator]]
+  * [[ModfileCreator]]
+* Editors
+  * [[ModEditors]]
+  *
 * [[Building]]
