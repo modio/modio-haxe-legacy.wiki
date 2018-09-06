@@ -1,6 +1,6 @@
 # getAllMods
 
-```
+```haxe
 getAllMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response_code:Int)):Int
 ```
 
@@ -30,7 +30,7 @@ The following filters types are available so far:
 
 # addMod
 
-```
+```haxe
 addMod(mod_creator:ModCreator, callback:(response_code:Int)):Int
 ```
 
@@ -51,7 +51,7 @@ Adds a new Mod to mod.io. Use the [[ModCreator]] to set the mods fields before u
 
 # editMod
 
-```
+```haxe
 editMod(mod_id:Int, mod_editor:ModEditor, callback:(response_code:Int)):Int
 ```
 
