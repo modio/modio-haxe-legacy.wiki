@@ -10,8 +10,8 @@ Subscribe the authenticated user to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id          | `Int` | Mod's unique identifier. |
-| callback    | `(response_code:Int)` | Function called once the process finished. |
+| mod_id   | `Int` | Mod's unique identifier. |
+| callback | `(response_code:Int)` | Function called once the process finished. |
 
 ## Callback parameters
 
@@ -31,8 +31,8 @@ Unsubscribe the authenticated user from the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mod_id          | `Int` | Mod's unique identifier. |
-| callback    | `(response_code:Int)` | Function called once the process finished. |
+| mod_id   | `Int` | Mod's unique identifier. |
+| callback | `(response_code:Int)` | Function called once the process finished. |
 
 ## Callback parameters
 
