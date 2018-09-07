@@ -11,7 +11,7 @@ ModfileCreator constructor.
 # setPath
 
 ```c++
-void ModfileCreator::setPath(const std::string& path)
+Void ModfileCreator::setPath(path:String)
 ```
 
 | Name | Type | Description |
@@ -21,7 +21,7 @@ void ModfileCreator::setPath(const std::string& path)
 # setVersion
 
 ```c++
-void ModfileCreator::setVersion(const std::string& path version)
+Void ModfileCreator::setVersion(version:String)
 ```
 
 | Name | Type | Description |
@@ -31,7 +31,7 @@ void ModfileCreator::setVersion(const std::string& path version)
 # setChangelog
 
 ```c++
-void ModfileCreator::setChangelog(const std::string& path changelog)
+Void ModfileCreator::setChangelog(changelog:String)
 ```
 
 | Name | Type | Description |
@@ -41,7 +41,7 @@ void ModfileCreator::setChangelog(const std::string& path changelog)
 # setActive
 
 ```c++
-void ModfileCreator::setActive(bool active)
+Void ModfileCreator::setActive(active:Bool)
 ```
 
 | Name | Type | Description |
@@ -51,7 +51,7 @@ void ModfileCreator::setActive(bool active)
 # setFilehash
 
 ```c++
-void ModfileCreator::setFilehash(const std::string& filehash)
+Void ModfileCreator::setFilehash(filehash:String)
 ```
 
 | Name | Type | Description |
