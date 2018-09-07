@@ -20,13 +20,7 @@ Browse mods on mod.io.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mods          | `Array<Dynamic>` | [[Mod]] array containing the returned mods. |
-| response_code | `Int` | Response status http code. |
-
-The following filters types are available so far:
-* MODIO_SORT_BY_ID
-* MODIO_SORT_BY_RATING
-* MODIO_SORT_BY_DATE_LIVE
-* MODIO_SORT_BY_DATE_UPDATED
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
 
 # addMod
 
@@ -47,7 +41,7 @@ Adds a new Mod to mod.io. Use the [[ModCreator]] to set the mods fields before u
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
 
 # editMod
 
