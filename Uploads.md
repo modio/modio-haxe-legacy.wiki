@@ -16,7 +16,7 @@ Registers a function to be called every time a modfile upload finishes.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response code returned from the mod.io API. See [[Response Code]]. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
 | mod_id        | `Int` | Id of the mod that was just uploaded. |
 
 # getModfileUploadQueue
