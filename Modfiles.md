@@ -18,4 +18,4 @@ Uploads a file to the corresponding mod. Use the [[ModfileCreator]] object to fi
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
