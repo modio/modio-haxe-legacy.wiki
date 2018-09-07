@@ -16,7 +16,7 @@
   * [[Environment]]
   * [[Filter type]]
   * [[Mod states]]
-  * [[Response codes]]
+  * [[Response code]]
 * Schemas
   * [[Mod]]
   * [[User]]
