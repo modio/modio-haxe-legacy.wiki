@@ -62,4 +62,4 @@ Updates the details of a corresponding mod. Use the [[ModEditor]] to set the mod
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
