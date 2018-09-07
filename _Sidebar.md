@@ -28,5 +28,5 @@
   * [[ModCreator]]
   * [[ModfileCreator]]
 * Editors
-  * [[ModEditors]]
+  * [[ModEditor]]
 * [[Building]]
