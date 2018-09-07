@@ -10,11 +10,11 @@ Get the authenticated user details.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| callback    | `(response_code:Int, user:Dynamic)` | Function called once the process finished. |
+| callback | `(response_code:Int, user:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mods          | `Dynamic` | [[User]] object returned. |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
