@@ -19,7 +19,7 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | Response code returned from the mod.io API. See [[Response Code]]. |
 
 # emailExchange
 
@@ -40,7 +40,7 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | Response code returned from the mod.io API. See [[Response Code]]. |
 
 # isLoggedIn
 
