@@ -11,57 +11,57 @@ ModCreator constructor.
 # setVisible
 
 ```c++
-void ModCreator::setVisible(u32 visible)
+Void ModCreator::setVisible(visible:Int)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| visible | `u32` | [[Mod visibility]] value. |
+| visible | `Int` | [[Mod visibility]] value. |
 
 # setMaturityOption
 
 ```c++
-void setMaturityOption(u32 maturity_option)
+Void setMaturityOption(maturity_option:Int)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| maturity_option | `u32` | [[Maturity option]] value. |
+| maturity_option | `Int` | [[Maturity option]] value. |
 
 # setLogoPath
 
 ```c++
-void ModCreator::setLogoPath(const std::string& logo_path)
+Void ModCreator::setLogoPath(logo_path:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| logo_path | `const std::string&` | Logo local path. |
+| logo_path | `String` | Logo local path. |
 
 # setName
 
 ```c++
-void ModCreator::setName(const std::string& name)
+Void ModCreator::setName(name:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| name | `const std::string&` | Name of the mod. |
+| name | `String` | Name of the mod. |
 
 # setNameid
 
 ```c++
-void ModCreator::setNameid(const std::string& nameid)
+Void ModCreator::setNameid(nameid:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| nameid | `const std::string&` | Unique SEO-friendly mod uri. |
+| nameid | `String` | Unique SEO-friendly mod uri. |
 
 # setSummary
 
 ```c++
-void ModCreator::setSummary(const std::string& summary)
+Void ModCreator::setSummary(summary:String)
 ```
 
 | Name | Type | Description |
@@ -71,39 +71,39 @@ void ModCreator::setSummary(const std::string& summary)
 # setDescription
 
 ```c++
-void ModCreator::setDescription(const std::string& description)
+Void ModCreator::setDescription(description:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| description | `const std::string&` | Description of the mod. |
+| description | `String` | Description of the mod. |
 
 # setHomepage
 
 ```c++
-void ModCreator::setHomepage(const std::string& homepage)
+Void ModCreator::setHomepage(homepage:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| homepage | `const std::string&` | Mod homepage URL. |
+| homepage | `String` | Mod homepage URL. |
 
 # setMetadata
 
 ```c++
-void ModCreator::setMetadataBlob(const std::string& metadata_blob)
+Void ModCreator::setMetadataBlob(metadata_blob:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| metadata_blob | `const std::string&` | Metadata for the mod. |
+| metadata_blob | `String` | Metadata for the mod. |
 
 # addTag
 
 ```c++
-void ModCreator::addTag(const std::string& tag)
+Void ModCreator::addTag(tag:String)
 ```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| tag | `const std::string&` | Add a tag to the mod. |
+| tag | `String` | Add a tag to the mod. |
