@@ -17,7 +17,7 @@ Subscribe the authenticated user to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
 
 # unsubscribeFromMod
 
@@ -38,4 +38,4 @@ Unsubscribe the authenticated user from the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | Response status http code. |
+| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
