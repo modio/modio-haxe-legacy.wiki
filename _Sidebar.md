@@ -12,6 +12,7 @@
   * [[Downloads]]
   * [[Uploads]]
 * Constants
+  * [[Visibility]]
   * [[Environment]]
   * [[Filter type]]
   * [[Mod states]]
