@@ -17,6 +17,8 @@
   * [[Filter type]]
   * [[Mod state]]
   * [[Response code]]
+  * [[Status]]
+  * [[Maturity option]]
 * Schemas
   * [[Mod object]]
   * [[User object]]
@@ -24,6 +26,11 @@
   * [[QueuedModDownload object]]
   * [[InstalledMod object]]
   * [[QueuedModfileUpload object]]
+  * [[Logo object]]
+  * [[Media object]]
+  * [[Stats object]]
+  * [[Tag object]]
+  * [[MetadataKVP object]]
 * Creators
   * [[ModCreator]]
   * [[ModfileCreator]]
