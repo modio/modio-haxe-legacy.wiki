@@ -16,5 +16,5 @@ Get the authenticated user details.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mods          | `Dynamic` | [[User]] object returned. |
+| mods          | `Dynamic` | [[User object]] returned. |
 | response_code | `Int` | [[Response Code]] returned from the mod.io API. |
