@@ -32,6 +32,8 @@
   * [[Tag object]]
   * [[MetadataKVP object]]
   * [[Avatar object]]
+  * [[Filehash object]]
+  * [[Download object]]
 * Creators
   * [[ModCreator]]
   * [[ModfileCreator]]
