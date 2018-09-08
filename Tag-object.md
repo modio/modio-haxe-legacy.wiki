@@ -1,4 +1,4 @@
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| date_added | `u32` | Unix timestamp of when tag was applied |
-| name | `std::string` | The contents of the tag |
+| date_added | `Int` | Unix timestamp of when tag was applied |
+| name       | `String` | The contents of the tag |
