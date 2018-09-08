@@ -15,7 +15,7 @@
   * [[Mod visibility]]
   * [[Environment]]
   * [[Filter type]]
-  * [[Mod states]]
+  * [[Mod state]]
   * [[Response code]]
 * Schemas
   * [[Mod object]]
