@@ -74,7 +74,7 @@ Registers a function to be called every time a mod is installed.
 getModDownloadQueue():Array<Dynamic>
 ```
 
-Returns an array of [[QueuedModDownload]] objects which represents the mods that are currently queued to be installed.
+Returns an array of [[QueuedModDownload object]] which represents the mods that are currently queued to be installed.
 
 # getInstalledMods
 
@@ -82,7 +82,7 @@ Returns an array of [[QueuedModDownload]] objects which represents the mods that
 getInstalledMods():Array<Dynamic>
 ```
 
-Returns an array of [[InstalledMod]] objects which represents the mods that are locally installed.
+Returns an array of [[InstalledMod object]] which represents the mods that are locally installed.
 
 # getModState
 
@@ -90,4 +90,4 @@ Returns an array of [[InstalledMod]] objects which represents the mods that are 
 getModState(mod_id:Int):Int
 ```
 
-Returns the state of the corresponding mod, see [[Mod states]].
+Returns the state of the corresponding mod, see [[Mod state]].
