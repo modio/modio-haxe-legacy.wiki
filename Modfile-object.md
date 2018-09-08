@@ -14,5 +14,5 @@ API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
 | virustotal_hash | `String` | VirusTotal proprietary hash |
 | changelog       | `String` | List of all changes in this file release |
 | metadata_blob   | `String` | Metadata stored by the game developer for this file. |
-| filehash        | `Filehash object` | [[Filehash object]] object |
-| download        | `modio::Download` | [[Download object]] object |
+| filehash        | `Filehash` | [[Filehash object]] object |
+| download        | `Download` | [[Download object]] object |
