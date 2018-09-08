@@ -1,4 +1,4 @@
-The QueuedModDownload structure is returned by the [[Upload]] functions. They represent mods to be uploaded to mod.io.
+The QueuedModDownload structure is returned by the [[Uploads]] functions. They represent mods to be uploaded to mod.io.
 
 API schema: n/a
 
