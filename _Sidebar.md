@@ -66,6 +66,7 @@
   * [[Avatar object]]
   * [[Filehash object]]
   * [[Download object]]
+  * [[Image object]]
 * Creators
   * [[ModCreator]]
   * [[ModfileCreator]]
