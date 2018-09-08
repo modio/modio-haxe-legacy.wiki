@@ -19,7 +19,7 @@ Browse mods on mod.io.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| mods          | `Array<Dynamic>` | [[Mod]] array containing the returned mods. |
+| mods          | `Array<Dynamic>` | [[Mod object]] array containing the returned mods. |
 | response_code | `Int` | [[Response Code]] returned from the mod.io API. |
 
 # addMod
