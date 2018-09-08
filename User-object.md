@@ -11,4 +11,4 @@ API schema: [User Object](https://docs.mod.io/#user-object)
 | timezone | `std::string` | The Timezone of the user, shown in {Country}/{City} format |
 | language | `std::string` | The users language preference, limited to two characters |
 | profile_url | `std::string` | URL to the user's mod.io profile page |
-| avatar | `Avatar` | [[modio::Avatar]] object containing avatar data |
+| avatar | `Avatar` | [[Avatar object]] containing avatar data |
