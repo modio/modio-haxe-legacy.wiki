@@ -6,4 +6,4 @@ API schema: n/a
 | modfile_id | `Int` | Unique modfile identifier. |
 | updated_at | `Int` | Unix timestamp of date mod was updated. |
 | path       | `String` | Local directory installation path. |
-| mod        | `Mod object` | [[Mod object]] object stored on cache. |
+| mod        | `Mod` | [[Mod object]] object stored on cache. |
