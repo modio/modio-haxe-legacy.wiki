@@ -25,4 +25,4 @@ Registers a function to be called every time a modfile upload finishes.
 getModfileUploadQueue():Array<Dynamic>
 ```
 
-Returns an array of [[QueuedModfileUpload]] objects which represents the mods that are currently queued to be uploaded.
+Returns an array of [[QueuedModfileUpload object]] which represents the mods that are currently queued to be uploaded.
