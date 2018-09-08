@@ -1,4 +1,4 @@
-API schemas: [Avatar Object](https://docs.mod.io/#avatar-object)
+API schema: [Avatar Object](https://docs.mod.io/#avatar-object)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
