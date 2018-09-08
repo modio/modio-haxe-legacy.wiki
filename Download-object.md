@@ -1,19 +1,6 @@
-The Download class contained by the [[modio::Modfile]] object.
-
-```c++
-class Download
-{
-public:
-  u32 date_expires;
-  std::string binary_url;
-};
-```
-
-API schemas: [Download Object](https://docs.mod.io/#download-object)
-
-C compatible base object: [[ModioDownload]]
+API schema: [Download Object](https://docs.mod.io/#download-object)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| date_expires | `u32` | Unix timestamp of when the binary_url will expire. |
-| binary_url   | `std::string` | URL to download the file from the mod.io CDN. |
+| date_expires | `Int` | Unix timestamp of when the binary_url will expire. |
+| binary_url   | `String` | URL to download the file from the mod.io CDN. |
