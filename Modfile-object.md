@@ -1,20 +1,18 @@
-The ModioModfile structure is returned by the [[Modfiles]] and [[Mods]] functions. They represent modfiles associated to mod.io mods.
-
 API schema: [Modfile Object](https://docs.mod.io/#modfile-object)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| id              | `u32` | Unique modfile identifier |
-| mod_id          | `u32` | Unique mod identifier |
-| virus_status    | `u32` | The status of the virus scan for the file |
-| virus_positive  | `long` | Has the file been positively flagged as a virus? |
-| date_added      | `long` | Unix timestamp of file upload time |
-| date_scanned    | `long` | Unix timestamp of file virus scan |
-| filesize        | `long` | Size of the file in bytes |
-| filename        | `std::string` | Name of the file including file extension |
-| version         | `std::string` | The release version this file represents |
-| virustotal_hash | `std::string` | VirusTotal proprietary hash |
-| changelog       | `std::string` | List of all changes in this file release |
-| metadata_blob   | `std::string` | Metadata stored by the game developer for this file. |
-| filehash        | `modio::Filehash` | [[Filehash object]] object |
+| id              | `Int` | Unique modfile identifier |
+| mod_id          | `Int` | Unique mod identifier |
+| virus_status    | `Int` | The status of the virus scan for the file |
+| virus_positive  | `Int` | Has the file been positively flagged as a virus? |
+| date_added      | `Int` | Unix timestamp of file upload time |
+| date_scanned    | `Int` | Unix timestamp of file virus scan |
+| filesize        | `Int` | Size of the file in bytes |
+| filename        | `String` | Name of the file including file extension |
+| version         | `String` | The release version this file represents |
+| virustotal_hash | `String` | VirusTotal proprietary hash |
+| changelog       | `String` | List of all changes in this file release |
+| metadata_blob   | `String` | Metadata stored by the game developer for this file. |
+| filehash        | `Filehash object` | [[Filehash object]] object |
 | download        | `modio::Download` | [[Download object]] object |
