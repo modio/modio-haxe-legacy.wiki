@@ -19,7 +19,7 @@
   * [[Environment]]
   * [[Event type]]
   * [[Maturity option]]
-  * [[Mod states]]
+  * [[Mod state]]
   * [[Mod visibility]]
   * [[Presentation option]]
   * [[Revenue options]]
