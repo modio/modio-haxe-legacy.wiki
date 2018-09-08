@@ -18,12 +18,12 @@
   * [[Mod states]]
   * [[Response code]]
 * Schemas
-  * [[Mod]]
-  * [[User]]
-  * [[Modfile]]
-  * [[QueuedModDownload]]
-  * [[InstalledMod]]
-  * [[QueuedModfileUpload]]
+  * [[Mod object]]
+  * [[User object]]
+  * [[Modfile object]]
+  * [[QueuedModDownload object]]
+  * [[InstalledMod object]]
+  * [[QueuedModfileUpload object]]
 * Creators
   * [[ModCreator]]
   * [[ModfileCreator]]
