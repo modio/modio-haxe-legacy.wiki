@@ -1,4 +1,6 @@
-Welcome to the modioHaxe wiki!
+Welcome to the mod.io [Haxe wrapper](https://apps.mod.io/haxe-wrapper) wiki! It wraps the [mod.io SDK](https://apps.mod.io/sdk) available on [Github](https://sdk.mod.io). It's currently compatible with Windows 32 bits, Linux 64 bits, and Mac OS. The wrapper still does not cover all the functionality the SDK provides yet but it's ready to offer fundamental mods support for your games. The mod.io's [getting started guide](https://apps.mod.io/guides/getting-started) is a good place to start if you are completely new to [mod.io](https://mod.io/) and it's [API](https://docs.mod.io/#getting-started).
+
+The wrapper simplifies the mod.io integration, working as an intermediary. However, this can also be achieved by using the API directly or by using engine specific plugins, for more information visit our [implementation options](https://docs.mod.io/#implementation).
 
 # Table of Contents
 
