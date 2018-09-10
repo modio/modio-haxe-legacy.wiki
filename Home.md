@@ -50,4 +50,4 @@ Welcome to the modioHaxe wiki!
   * [[Report type]]
   * [[Status]]
   * [[Submission option]]
-* [[Building]]
+* [[Building]]: Learn how to build mod.io Haxe wrapper from source.
