@@ -17,7 +17,7 @@ Subscribe the authenticated user to a corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `Dynamic` | [[Response object]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] |
 
 # unsubscribeFromMod
 
@@ -38,4 +38,4 @@ Unsubscribe the authenticated user from the corresponding mod.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `Dynamic` | [[Response object]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] |
