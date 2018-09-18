@@ -18,6 +18,7 @@ The wrapper simplifies the mod.io integration, working as an intermediary. Howev
 * **Schemas:** List of all Haxe Dynamic objects representing mod.io schemas.
   * [[Avatar object]]
   * [[Download object]]
+  * [[Error object]]
   * [[Filehash object]]
   * [[Image object]]
   * [[InstalledMod object]]
@@ -28,6 +29,7 @@ The wrapper simplifies the mod.io integration, working as an intermediary. Howev
   * [[Modfile object]]
   * [[QueuedModDownload object]]
   * [[QueuedModfileUpload object]]
+  * [[Response object]]
   * [[Stats object]]
   * [[Tag object]]
   * [[User object]]
