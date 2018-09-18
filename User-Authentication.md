@@ -3,7 +3,7 @@ User Authentication methods make possible handling user sessions. For more infor
 # emailRequest
 
 ```haxe
-emailRequest(email:String, callback:(response_code:Int)):Void
+emailRequest(email:String, callback:(response:Dynamic)):Void
 ```
 
 Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
@@ -13,18 +13,18 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | email    | `String` | User's email. |
-| callback | `(response_code:Int)` | Function called once the process finished. |
+| callback | `(response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] |
 
 # emailExchange
 
 ```haxe
-emailExchange(security_code:String, callback:(response_code:Int)):Void
+emailExchange(security_code:String, callback:(response:Dynamic)):Void
 ```
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
@@ -34,13 +34,13 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | security_code | `String` | 5-digit code sent to users via email when `emailRequest` was called. |
-| callback | `(response_code:Int)` | Function called once the process finished. |
+| callback | `(response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] returned from the mod.io API. |
 
 # isLoggedIn
 
