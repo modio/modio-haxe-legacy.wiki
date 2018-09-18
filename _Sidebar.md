@@ -14,6 +14,7 @@
 * Schemas
   * [[Avatar object]]
   * [[Download object]]
+  * [[Error object]]
   * [[Filehash object]]
   * [[Image object]]
   * [[InstalledMod object]]
@@ -24,6 +25,7 @@
   * [[Modfile object]]
   * [[QueuedModDownload object]]
   * [[QueuedModfileUpload object]]
+  * [[Response object]]
   * [[Stats object]]
   * [[Tag object]]
   * [[User object]]
