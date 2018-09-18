@@ -1,7 +1,7 @@
 # getAllMods
 
 ```haxe
-getAllMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response_code:Int)):Int
+getAllMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>, response:Dynamic)):Int
 ```
 
 Browse mods on mod.io.
@@ -13,19 +13,19 @@ Browse mods on mod.io.
 | filter_type | `Int` | [[Filter type]] constant. |
 | limit       | `Int` | Number of results limit. |
 | offset      | `Int` | Number of results skipped. |
-| callback    | `(mods:Array<Dynamic>, response_code:Int)` | Function called once the process finished. |
+| callback    | `(mods:Array<Dynamic>, response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mods          | `Array<Dynamic>` | [[Mod object]] array containing the returned mods. |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] |
 
 # addMod
 
 ```haxe
-addMod(mod_creator:ModCreator, callback:(response_code:Int)):Int
+addMod(mod_creator:ModCreator, callback:(response:Dynamic)):Int
 ```
 
 Adds a new Mod to mod.io. Use the [[ModCreator]] to set the mods fields before uploading.
@@ -35,18 +35,18 @@ Adds a new Mod to mod.io. Use the [[ModCreator]] to set the mods fields before u
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_creator | `ModCreator` | [[ModCreator]] object. |
-| callback    | `(response_code:Int)` | Function called once the process finished. |
+| callback    | `(response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Int` | [[Response object]] |
 
 # editMod
 
 ```haxe
-editMod(mod_id:Int, mod_editor:ModEditor, callback:(response_code:Int)):Int
+editMod(mod_id:Int, mod_editor:ModEditor, callback:(response:Dynamic)):Int
 ```
 
 Updates the details of a corresponding mod. Use the [[ModEditor]] to set the mods fields before editing.
@@ -56,10 +56,10 @@ Updates the details of a corresponding mod. Use the [[ModEditor]] to set the mod
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_editor | `ModEditor` | [[ModEditor]] object. |
-| callback   | `(response_code:Int)` | Function called once the process finished. |
+| callback   | `(response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] |
