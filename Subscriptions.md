@@ -1,7 +1,7 @@
 # subscribeToMod
 
 ```haxe
-subscribeToMod(mod_id:Int, callback:(response_code:Int)):Void
+subscribeToMod(mod_id:Int, callback:(response:Dynamic)):Void
 ```
 
 Subscribe the authenticated user to a corresponding mod.
@@ -11,18 +11,18 @@ Subscribe the authenticated user to a corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id   | `Int` | Mod's unique identifier. |
-| callback | `(response_code:Int)` | Function called once the process finished. |
+| callback | `(response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] returned from the mod.io API. |
 
 # unsubscribeFromMod
 
 ```haxe
-unsubscribeFromMod(mod_id:Int, callback:(response_code:Int)):Void
+unsubscribeFromMod(mod_id:Int, callback:(response:Dynamic)):Void
 ```
 
 Unsubscribe the authenticated user from the corresponding mod.
@@ -32,10 +32,10 @@ Unsubscribe the authenticated user from the corresponding mod.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | mod_id   | `Int` | Mod's unique identifier. |
-| callback | `(response_code:Int)` | Function called once the process finished. |
+| callback | `(response:Dynamic)` | Function called once the process finished. |
 
 ## Callback parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response_code | `Int` | [[Response Code]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] returned from the mod.io API. |
