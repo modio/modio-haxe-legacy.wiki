@@ -18,4 +18,4 @@ Uploads a file to the corresponding mod. Use the [[ModfileCreator]] object to fi
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| response | `Dynamic` | [[Response object]] returned from the mod.io API. |
+| response | `Dynamic` | [[Response object]] |
