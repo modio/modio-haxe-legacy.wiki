@@ -4,11 +4,11 @@
 setUploadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
-SDK documentation: [modioSetUploadListener](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiosetuploadlistener)
-
-API documentation: n/a
-
 Registers a function to be called every time a modfile upload finishes.
+
+**SDK documentation:** [modioSetUploadListener](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiosetuploadlistener)
+
+**API documentation:** n/a
 
 ## Function parameters
 
@@ -29,8 +29,8 @@ Registers a function to be called every time a modfile upload finishes.
 getModfileUploadQueue():Array<Dynamic>
 ```
 
-SDK documentation: [modioGetModUploadQueueCount](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiogetmoduploadqueuecount) and [modioGetModfileUploadQueue](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiogetmodfileuploadqueue)
-
-API documentation: n/a
-
 Returns an array of [[QueuedModfileUpload object]] which represents the mods that are currently queued to be uploaded.
+
+**SDK documentation:** [modioGetModUploadQueueCount](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiogetmoduploadqueuecount) and [modioGetModfileUploadQueue](https://github.com/DBolical/modioSDK/wiki/Uploads-%28C-compatible%29#modiogetmodfileuploadqueue)
+
+**API documentation:** n/a
