@@ -4,11 +4,11 @@
 getAuthenticatedUser(callback:(response:Dynamic, user:Dynamic)):Int
 ```
 
-SDK documentation: [modioGetAuthenticatedUser](https://github.com/DBolical/modioSDK/wiki/Me-%28C-compatible%29#modiogetauthenticateduser)
-
-API documentation: [Get Authenticated User](https://docs.mod.io/#get-authenticated-user)
-
 Get the authenticated user details.
+
+**SDK documentation:** [modioGetAuthenticatedUser](https://github.com/DBolical/modioSDK/wiki/Me-%28C-compatible%29#modiogetauthenticateduser)
+
+**API documentation:** [Get Authenticated User](https://docs.mod.io/#get-authenticated-user)
 
 ## Function parameters
 
