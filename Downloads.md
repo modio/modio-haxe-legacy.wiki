@@ -4,11 +4,11 @@
 installMod(mod_id:Int):Void
 ```
 
-SDK documentation: [modioInstallMod](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioinstallmod)
-
-API documentation: n/a
-
 Adds the corresponding mod to download queue to be installed locally.
+
+**SDK documentation:** [modioInstallMod](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioinstallmod)
+
+**API documentation:** n/a
 
 ## Function parameters
 
@@ -22,11 +22,11 @@ Adds the corresponding mod to download queue to be installed locally.
 uninstallMod(mod_id:Int):Void
 ```
 
-SDK documentation: [modioUninstallMod](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiouninstallmod)
-
-API documentation: n/a
-
 Removes the corresponding mod from the local storage.
+
+**SDK documentation:** [modioUninstallMod](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiouninstallmod)
+
+**API documentation:** n/a
 
 ## Function parameters
 
@@ -40,11 +40,11 @@ Removes the corresponding mod from the local storage.
 pauseDownloads():Void
 ```
 
-SDK documentation: [modioPauseDownloads](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiopausedownloads)
-
-API documentation: n/a
-
 Pauses the current downloads. The state of the download queue is stored to it can be continued even after the mod.io SDK is shutdown.
+
+**SDK documentation:** [modioPauseDownloads](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiopausedownloads)
+
+**API documentation:** n/a
 
 # resumeDownloads
 
@@ -52,11 +52,11 @@ Pauses the current downloads. The state of the download queue is stored to it ca
 resumeDownloads():Void
 ```
 
-SDK documentation: [modioResumeDownloads](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioresumedownloads)
-
-API documentation: n/a
-
 Resumes the downloads after a pause.
+
+**SDK documentation:** [modioResumeDownloads](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioresumedownloads)
+
+**API documentation:** n/a
 
 # prioritizeDownload
 
@@ -64,11 +64,11 @@ Resumes the downloads after a pause.
 prioritizeDownload(mod_id:Int):Void
 ```
 
-SDK documentation: [modioPrioritizeModDownload](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioprioritizemoddownload)
-
-API documentation: n/a
-
 Puts the corresponding mod download to the front of the download queue.
+
+**SDK documentation:** [modioPrioritizeModDownload](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modioprioritizemoddownload)
+
+**API documentation:** n/a
 
 ## Function parameters
 
@@ -82,11 +82,11 @@ Puts the corresponding mod download to the front of the download queue.
 setDownloadListener(callback:(response_code:Int, mod_id:Int)):Void
 ```
 
-SDK documentation: [modioSetDownloadListener](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiosetdownloadlistener)
-
-API documentation: n/a
-
 Registers a function to be called every time a mod is installed.
+
+**SDK documentation:** [modioSetDownloadListener](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiosetdownloadlistener)
+
+**API documentation:** n/a
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -98,11 +98,11 @@ Registers a function to be called every time a mod is installed.
 getModDownloadQueue():Array<Dynamic>
 ```
 
-SDK documentation: [modioGetModDownloadQueueCount](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmoddownloadqueuecount) and [modioGetModDownloadQueue](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmoddownloadqueue)
-
-API documentation: n/a
-
 Returns an array of [[QueuedModDownload object]] which represents the mods that are currently queued to be installed.
+
+**SDK documentation:** [modioGetModDownloadQueueCount](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmoddownloadqueuecount) and [modioGetModDownloadQueue](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmoddownloadqueue)
+
+**API documentation:** n/a
 
 # getInstalledMods
 
@@ -110,11 +110,11 @@ Returns an array of [[QueuedModDownload object]] which represents the mods that 
 getInstalledMods():Array<Dynamic>
 ```
 
-SDK documentation: [modioGetAllInstalledModsCount](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetallinstalledmodscount) and [modioGetAllInstalledMods](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetallinstalledmods)
-
-API documentation: n/a
-
 Returns an array of [[InstalledMod object]] which represents the mods that are locally installed.
+
+**SDK documentation:** [modioGetAllInstalledModsCount](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetallinstalledmodscount) and [modioGetAllInstalledMods](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetallinstalledmods)
+
+**API documentation:** n/a
 
 # getModState
 
@@ -122,8 +122,8 @@ Returns an array of [[InstalledMod object]] which represents the mods that are l
 getModState(mod_id:Int):Int
 ```
 
-SDK documentation: [modioGetModState](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmodstate)
-
-API documentation: n/a
-
 Returns the state of the corresponding mod, see [[Mod state]].
+
+**SDK documentation:** [modioGetModState](https://github.com/DBolical/modioSDK/wiki/Downloads-%28C-compatible%29#modiogetmodstate)
+
+**API documentation:** n/a
