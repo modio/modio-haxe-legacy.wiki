@@ -6,6 +6,10 @@ User Authentication methods make possible handling user sessions. For more infor
 emailRequest(email:String, callback:(response:Dynamic)):Void
 ```
 
+SDK documentation: [modioEmailRequest](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailrequest)
+
+API documentation: [Authentication](https://docs.mod.io/#authentication)
+
 Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
 
 ## Function parameters
@@ -26,6 +30,9 @@ Requests a 5-digit security code to be sent via email. [emailExchange](#emailexc
 ```haxe
 emailExchange(security_code:String, callback:(response:Dynamic)):Void
 ```
+SDK documentation: [modioEmailExchange](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailexchange)
+
+API documentation: [Authentication](https://docs.mod.io/#authentication)
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
@@ -48,6 +55,10 @@ Exchanges the 5-digit code for an authentication token. The token is handled int
 isLoggedIn():Bool
 ```
 
+SDK documentation: [modioIsLoggedIn](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioisloggedin)
+
+API documentation: [Authentication](https://docs.mod.io/#authentication)
+
 Returns true if the user is logged in, otherwise returns false.
 
 # logout
@@ -55,5 +66,9 @@ Returns true if the user is logged in, otherwise returns false.
 ```haxe
 logout():Bool
 ```
+
+SDK documentation: [modioLogout](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modiologout)
+
+API documentation: [Authentication](https://docs.mod.io/#authentication)
 
 Logs out the user from mod.io.
