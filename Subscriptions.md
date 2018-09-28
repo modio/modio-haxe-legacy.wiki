@@ -4,6 +4,10 @@
 subscribeToMod(mod_id:Int, callback:(response:Dynamic)):Void
 ```
 
+SDK documentation: [modioSubscribeToMod](https://github.com/DBolical/modioSDK/wiki/Subscriptions-%28C-compatible%29#modiosubscribetomod)
+
+API documentation: [Subscribe To Mod](https://docs.mod.io/#subscribe-to-mod)
+
 Subscribe the authenticated user to a corresponding mod.
 
 ## Function parameters
@@ -24,6 +28,10 @@ Subscribe the authenticated user to a corresponding mod.
 ```haxe
 unsubscribeFromMod(mod_id:Int, callback:(response:Dynamic)):Void
 ```
+
+SDK documentation: [modioUnsubscribeFromMod](https://github.com/DBolical/modioSDK/wiki/Subscriptions-%28C-compatible%29#modiounsubscribefrommod)
+
+API documentation: [Unsubscribe From Mod](https://docs.mod.io/#unsubscribe-from-mod)
 
 Unsubscribe the authenticated user from the corresponding mod.
 
