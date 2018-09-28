@@ -6,7 +6,7 @@ init(environment:Int, game_id:Int, api_key:String):Void
 
 SDK documentation: [modioInit](https://github.com/DBolical/modioSDK/wiki/Initialization,-Process-and-Shutdown-(C-compatible)#modioinit)
 
-API documentation: [Authentication](https://docs.mod.io/#authentication)
+API documentation: n/a
 
 Initializes mod.io SDK on your project to access API functionality. This will setup a `.modio/` directory as mod.io working directory in your project's path.
 
