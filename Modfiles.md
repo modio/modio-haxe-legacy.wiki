@@ -6,7 +6,7 @@ addModfile(mod_id:Int, modfile_creator:ModfileCreator, callback:(response:Dynami
 
 Uploads a file to the corresponding mod. Use the [[ModfileCreator]] object to fill the fields.
 
-**SDK documentation:** [modioAddModfile](https://github.com/DBolical/modioSDK/wiki/Modfiles-%28C-compatible%29#modioaddmodfile)
+**SDK documentation:** [modioAddModfile](https://github.com/modio/SDK/wiki/Modfiles-%28C-compatible%29#modioaddmodfile)
 
 **API documentation:** [Add Modfile](https://docs.mod.io/#add-modfile)
 

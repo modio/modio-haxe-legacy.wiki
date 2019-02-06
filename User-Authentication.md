@@ -1,4 +1,4 @@
-User Authentication methods make possible handling user sessions. For more information about the methods wrapped please visit [User Authentication (C compatible)](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29) documentation on the SDK wiki.
+User Authentication methods make possible handling user sessions. For more information about the methods wrapped please visit [User Authentication (C compatible)](https://github.com/modio/SDK/wiki/User-Authentication-%28C-compatible%29) documentation on the SDK wiki.
 
 # emailRequest
 
@@ -8,7 +8,7 @@ emailRequest(email:String, callback:(response:Dynamic)):Void
 
 Requests a 5-digit security code to be sent via email. [emailExchange](#emailexchange) should be called after to complete the authentication process.
 
-**SDK documentation:** [modioEmailRequest](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailrequest)
+**SDK documentation:** [modioEmailRequest](https://github.com/modio/SDK/wiki/User-Authentication-%28C-compatible%29#modioemailrequest)
 
 **API documentation:** [Authentication](https://docs.mod.io/#authentication)
 
@@ -33,7 +33,7 @@ emailExchange(security_code:String, callback:(response:Dynamic)):Void
 
 Exchanges the 5-digit code for an authentication token. The token is handled internally by the SDK.
 
-**SDK documentation:** [modioEmailExchange](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioemailexchange)
+**SDK documentation:** [modioEmailExchange](https://github.com/modio/SDK/wiki/User-Authentication-%28C-compatible%29#modioemailexchange)
 
 **API documentation:** [Authentication](https://docs.mod.io/#authentication)
 
@@ -58,7 +58,7 @@ isLoggedIn():Bool
 
 Returns true if the user is logged in, otherwise returns false.
 
-**SDK documentation:** [modioIsLoggedIn](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modioisloggedin)
+**SDK documentation:** [modioIsLoggedIn](https://github.com/modio/SDK/wiki/User-Authentication-%28C-compatible%29#modioisloggedin)
 
 **API documentation:** [Authentication](https://docs.mod.io/#authentication)
 
@@ -70,6 +70,6 @@ logout():Bool
 
 Logs out the user from mod.io.
 
-**SDK documentation:** [modioLogout](https://github.com/DBolical/modioSDK/wiki/User-Authentication-%28C-compatible%29#modiologout)
+**SDK documentation:** [modioLogout](https://github.com/modio/SDK/wiki/User-Authentication-%28C-compatible%29#modiologout)
 
 **API documentation:** [Authentication](https://docs.mod.io/#authentication)

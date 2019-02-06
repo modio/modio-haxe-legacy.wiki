@@ -6,7 +6,7 @@ getAllMods(filter_type:Int, limit:Int, offset:Int, callback:(mods:Array<Dynamic>
 
 Browse mods on mod.io.
 
-**SDK documentation:** [modioGetAllMods](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modiogetallmods)
+**SDK documentation:** [modioGetAllMods](https://github.com/modio/SDK/wiki/Mods-%28C-compatible%29#modiogetallmods)
 
 **API documentation:** [Get All Mods](https://docs.mod.io/#get-all-mods)
 
@@ -34,7 +34,7 @@ addMod(mod_creator:ModCreator, callback:(response:Dynamic)):Int
 
 Adds a new Mod to mod.io. Use the [[ModCreator]] to set the mods fields before uploading.
 
-**SDK documentation:** [modioAddMod](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modioaddmod)
+**SDK documentation:** [modioAddMod](https://github.com/modio/SDK/wiki/Mods-%28C-compatible%29#modioaddmod)
 
 **API documentation:** [Add Mod](https://docs.mod.io/#add-mod)
 
@@ -59,7 +59,7 @@ editMod(mod_id:Int, mod_editor:ModEditor, callback:(response:Dynamic)):Int
 
 Updates the details of a corresponding mod. Use the [[ModEditor]] to set the mods fields before editing.
 
-**SDK documentation:** [modioEditMod](https://github.com/DBolical/modioSDK/wiki/Mods-%28C-compatible%29#modioeditmod)
+**SDK documentation:** [modioEditMod](https://github.com/modio/SDK/wiki/Mods-%28C-compatible%29#modioeditmod)
 
 **API documentation:** [Edit Mod](https://docs.mod.io/#edit-mod)
 
