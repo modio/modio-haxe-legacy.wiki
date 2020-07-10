@@ -1,4 +1,4 @@
-The NDLL acts as a "glue code" between C and Haxe, you write your functions on C and then you can call them on Haxe by using Haxe's [C Foreign Functions Interface](http://old.haxe.org/doc/cpp/ffi). You build the NDLL just like any other shared library on your C++ compiler. Use the corresponding command to build it.
+This is a guide to build the mod.io NDLL for compatible with your Haxe project. The NDLL acts as a "glue code" between C and Haxe, you write your functions on C and then you can call them on Haxe by using Haxe's [C Foreign Functions Interface](http://old.haxe.org/doc/cpp/ffi). You build the NDLL just like any other shared library on your C++ compiler. Use the corresponding command to build it.
 
 # Prerequisites
 
@@ -9,30 +9,28 @@ The NDLL acts as a "glue code" between C and Haxe, you write your functions on C
 
 ## Visual Studio on Windows
 
-Note: This should work on *Visual Studio 15 2017* and newer versions. You will need to additionally install the *Visual Studio C++ Redistributable*.
+Tested on *Visual Studio 15 2017*, should work on newer versions too. You will need to install the *Visual Studio C++ Redistributable* beforehand.
+
+Run the following in the `x86 Native Tools Command prompt`:
 
 ```bash
-cl /D_USRDLL /D_WINDLL ./src/modioWrapper.cpp ./src/modioWrapperCallbacks.cpp ./src/modioWrapperObjects.cpp lib/windows32/modio.lib /I include /link /DLL /OUT:./modioWrapperWindows_x86.ndll
+ExamplesBuildWindows.bat
 ```
 
-This will generate the `modioWrapperWindows_x86.ndll`.
+The ndll is now located at `bin/modioWrapperWindows_x86.ndll`.
 
 ## G++ on Linux
 
 ```bash
-g++ -L./lib/linux64 ./src/modioWrapper.cpp ./src/modioWrapperCallbacks.cpp ./src/modioWrapperObjects.cpp -shared -o ./modioWrapperLinux_x64.ndll -I./include -lmodio -fPIC -Wl,-rpath . -std=c++11
+sh LinuxBuild64bits.sh
 ```
 
-This will generate the `modioWrapperLinux_x64.ndll`.
+The ndll is now located at `bin/modioWrapperLinux_x64.ndll`.
 
 ## Clang on Mac OS
 
 ```bash
-clang++ -shared -L./lib/macos -lmodio ./src/modioWrapper.cpp ./src/modioWrapperCallbacks.cpp ./src/modioWrapperObjects.cpp -o ./modioWrapperMacOS.ndll -I./include -std=c++11
+sh MacOsBuild.sh
 ```
 
-This will generate the `modioWrapperMacOS.ndll`.
-
-# Shell Scripts
-
-`LinuxBuild64bits.sh`, `MacOSBuild.sh` and `VisualBuild32bits.bat` have been added to this repository to automate the building and testing process. You can use and adapt them to your own setup.
+The ndll is now located at `bin/modioWrapperMacOS.ndll`.
