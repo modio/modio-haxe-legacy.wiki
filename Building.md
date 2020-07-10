@@ -1,4 +1,4 @@
-This is a guide to build the mod.io NDLL for compatible with your Haxe project. The NDLL acts as a "glue code" between C and Haxe, you write your functions on C and then you can call them on Haxe by using Haxe's [C Foreign Functions Interface](http://old.haxe.org/doc/cpp/ffi). You build the NDLL just like any other shared library on your C++ compiler. Use the corresponding command to build it.
+In this guide we build the mod.io NDLL needed to add mod.io functionality into Haxe projects. The NDLL acts as a "glue code" between C and Haxe, you write your functions on C and then you can call them on Haxe by using Haxe's [C Foreign Functions Interface](http://old.haxe.org/doc/cpp/ffi). You build the NDLL just like any other shared library on your C++ compiler. Use the corresponding command to build it.
 
 # Prerequisites
 
